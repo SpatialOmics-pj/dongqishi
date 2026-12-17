@@ -32,6 +32,8 @@ Students interested in data modeling, AI for Science, large language models, or 
 
 {% assign recent_publications = site.publications | sort: "date" | reverse %}
 <ul>
+  <li><strong>2026</strong> — Selected as a Young Top Talent under the Guangdong Pearl River Talent Plan (<strong>广东省“珠江人才计划”青年拔尖人才</strong>).</li>
+  <li><strong>2026</strong> — Selected for a Category C Specially Appointed Position under Shenzhen's Pengcheng Peacock Plan (<strong>深圳市“鹏城孔雀计划”特聘岗位C类人才</strong>).</li>
 {% for post in recent_publications limit: 3 %}
   <li><strong>{{ post.date | date: "%Y" }}</strong> — {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}. <em>{{ post.venue }}</em>.</li>
 {% endfor %}
