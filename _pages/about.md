@@ -9,6 +9,8 @@ redirect_from:
 
 I am an Assistant Professor in the College of Big Data and Internet at Shenzhen Technology University. I received my Ph.D. in Statistics from Hong Kong Baptist University in 2023.
 
+2026年入选广东省“珠江人才计划”青年拔尖人才、深圳市“鹏城孔雀计划”特聘岗位C类人才。
+
 ## Research Areas
 
 Spatial omics analysis, statistical learning and biostatistics, AI for Science, and agentic AI.
@@ -32,8 +34,8 @@ Students interested in data modeling, AI for Science, large language models, or 
 
 {% assign recent_publications = site.publications | sort: "date" | reverse %}
 <ul>
-  <li><strong>2026</strong> — Selected as a Young Top Talent under the Guangdong Pearl River Talent Plan (<strong>广东省“珠江人才计划”青年拔尖人才</strong>).</li>
-  <li><strong>2026</strong> — Selected for a Category C Specially Appointed Position under Shenzhen's Pengcheng Peacock Plan (<strong>深圳市“鹏城孔雀计划”特聘岗位C类人才</strong>).</li>
+  <li><strong>2026</strong> — 入选广东省“珠江人才计划”青年拔尖人才。</li>
+  <li><strong>2026</strong> — 入选深圳市“鹏城孔雀计划”特聘岗位C类人才。</li>
 {% for post in recent_publications limit: 3 %}
   <li><strong>{{ post.date | date: "%Y" }}</strong> — {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}. <em>{{ post.venue }}</em>.</li>
 {% endfor %}
